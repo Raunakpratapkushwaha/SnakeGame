@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Remove browser margins */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Pixel font fallback */
+* {
+    font-family: monospace;
+}
+
+/* Smooth transition for theme */
+html {
+    transition: background-color .3s;
+}
+
+body {
+    transition: background-color .3s;
+}
